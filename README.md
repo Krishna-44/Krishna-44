@@ -1,4 +1,4 @@
-## Hi, I'm Krishna Gupta 👋
+## Hi, I'm Krishna Goyal 👋
 
 **Full-stack + AI engineer** · B.Tech in Computer Science & Business Systems at **Amity University, Noida**
 (2023–2027) · Delhi NCR, India
