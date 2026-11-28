@@ -25,12 +25,12 @@ tooling that make them usable.
 | 📄 **[ClauseLedger](https://github.com/Krishna-44/clauseledger)** | Audits invoices against the contract that governs them — rate drift, dead surcharges, rebates nobody invoked, credits nobody claimed, each citing its clause. Refuses to double-count competing claims. 264 tests. [Demo](https://krishna-44.github.io/tools-demo/clauseledger.html) | Python · FastAPI · Pydantic |
 | 📅 **[Renewal Radar](https://github.com/Krishna-44/renewal-radar)** | Auto-renewals get missed by people who knew the date. Works the real deadline backwards from the term end through notice transit and internal approval. 218 tests. [Demo](https://krishna-44.github.io/tools-demo/renewal-radar.html) | Python · Pydantic |
 | 💊 **[RxAudit](https://github.com/Krishna-44/rxaudit)** | Pharmaceutical purchase-invoice audit: landed cost per received unit against the MRP/PTR/PTS ladder, with claim, compliance and margin kept apart. 235 tests. [Demo](https://krishna-44.github.io/tools-demo/rxaudit.html) | Python · Pydantic |
-| 🏎️ **[NEONDRIFT GP](https://github.com/Krishna-44/neon-drift-)** | A 3D racing game you drive with your hands: webcam hand tracking runs in a Web Worker and feeds a gesture engine and a deterministic 120 Hz vehicle simulation, with AI opponents. 80+ tests, desktop build. | TypeScript · Three.js · MediaPipe · Electron |
+| 🏎️ **[NEONDRIFT GP](https://github.com/Krishna-44/neon-drift)** | A 3D racing game you drive with your hands: webcam hand tracking runs in a Web Worker and feeds a gesture engine and a deterministic 120 Hz vehicle simulation, with AI opponents. 80+ tests, desktop build. | TypeScript · Three.js · MediaPipe · Electron |
 | 📚 **[RAG Doc Assistant](https://github.com/Krishna-44/rag-doc-assistant)** | Question answering over your documents. Hybrid BM25 + dense retrieval, Claude answers with native citations, abstains on out-of-scope questions, and a retrieval benchmark runs in CI. | Python · FastAPI · scikit-learn · Claude API |
 | 🤖 **[LLM Tool Agent](https://github.com/Krishna-44/llm-tool-agent)** | A transparent tool-using agent: typed Python functions become tool schemas; parallel tool calls, sandboxed file access, human approval for side effects, tracing and an end-to-end eval suite. | Python · Claude API |
 | 🏭 **[Predictive Maintenance ML](https://github.com/Krishna-44/predictive-maintenance-ml)** | Predicts machine failures, remaining useful life and anomalies from sensor data, with leakage-free evaluation and alert thresholds set from maintenance costs. Fleet dashboard included. | Python · scikit-learn · pandas · FastAPI |
 | 📄 **[Resume–Job Matcher](https://github.com/Krishna-44/resume-job-matcher)** | Explainable resume screening: skill evidence, partial credit for related skills, gap analysis, and personal details removed before anything is scored. | Python · NLP · FastAPI |
-| 📈 **[AIFOS](https://github.com/Krishna-44/trading-model-llm-)** | A paper-first, multi-agent trading research platform: an agent committee, a risk engine with kill switches, walk-forward backtests, and a hard gate in front of live trading. | Python · FastAPI · PyTorch · Next.js |
+| 📈 **[AIFOS](https://github.com/Krishna-44/aifos-trading)** | A paper-first, multi-agent trading research platform: an agent committee, a risk engine with kill switches, walk-forward backtests, and a hard gate in front of live trading. | Python · FastAPI · PyTorch · Next.js |
 
 ### 🔒 Recent work in private repositories
 
@@ -48,12 +48,12 @@ tooling that make them usable.
 ### 🔧 More projects
 
 - **[Manufacturing reliability platform](https://github.com/Krishna-44/Autonomous-AI-Manufacturing-Reliability-Infrastructure-Protection-Platform)** — LLM agents with vector memory and n8n workflows that detect and recover failures across a plant's MES stack (PLCs, cameras, servers), with circuit breakers and mock-safe defaults.
-- **[Industrial RTLS platform](https://github.com/Krishna-44/factory-tracking-using-gateways-)** — real-time location of assets from BLE gateways fused with camera fiducials, with alerts, replay and an operations dashboard.
-- **[Healer](https://github.com/Krishna-44/server-healer-)** — a cross-platform self-healing watchdog that health-checks services and safely restarts them, with a circuit breaker against restart loops.
+- **[Industrial RTLS platform](https://github.com/Krishna-44/factory-rtls)** — real-time location of assets from BLE gateways fused with camera fiducials, with alerts, replay and an operations dashboard.
+- **[Healer](https://github.com/Krishna-44/server-healer)** — a cross-platform self-healing watchdog that health-checks services and safely restarts them, with a circuit breaker against restart loops.
 - **[Go Ride](https://github.com/Krishna-44/go-ride)** — real-time ride tracking on live maps (MERN, Socket.IO, Mapbox).
 - **[Job Swap](https://github.com/Krishna-44/cursor-job-swap)** — matches employees for job swaps that cut commute time, using embeddings.
 - **[AutoFlow AI](https://github.com/Krishna-44/flow-geenie)** — turns natural-language prompts into automation workflows.
-- **[ARISE](https://github.com/Krishna-44/ARISE-)** — an autonomous robot on Arduino/ESP32 with sensor-based navigation and obstacle detection.
+- **[ARISE](https://github.com/Krishna-44/arise-robot)** — an autonomous robot on Arduino/ESP32 with sensor-based navigation and obstacle detection.
 
 ### 🛠️ Tech I use
 
