@@ -15,10 +15,16 @@ tooling that make them usable.
 - 🎖️ Google Project Management Professional Certificate · founder of Caelith, a fragrance and
   lifestyle brand · state-level competitive shooter
 
+> ### 🔗 [Live demo — three contract-and-invoice audit tools](https://krishna-44.github.io/tools-demo/)
+> Each page is real output from the tool itself, not a mock-up. Nothing to install.
+
 ### ⭐ Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
+| 📄 **[ClauseLedger](https://github.com/Krishna-44/clauseledger)** | Audits invoices against the contract that governs them — rate drift, dead surcharges, rebates nobody invoked, credits nobody claimed, each citing its clause. Refuses to double-count competing claims. 264 tests. [Demo](https://krishna-44.github.io/tools-demo/clauseledger.html) | Python · FastAPI · Pydantic |
+| 📅 **[Renewal Radar](https://github.com/Krishna-44/renewal-radar)** | Auto-renewals get missed by people who knew the date. Works the real deadline backwards from the term end through notice transit and internal approval. 218 tests. [Demo](https://krishna-44.github.io/tools-demo/renewal-radar.html) | Python · Pydantic |
+| 💊 **[RxAudit](https://github.com/Krishna-44/rxaudit)** | Pharmaceutical purchase-invoice audit: landed cost per received unit against the MRP/PTR/PTS ladder, with claim, compliance and margin kept apart. 235 tests. [Demo](https://krishna-44.github.io/tools-demo/rxaudit.html) | Python · Pydantic |
 | 🏎️ **[NEONDRIFT GP](https://github.com/Krishna-44/neon-drift-)** | A 3D racing game you drive with your hands: webcam hand tracking runs in a Web Worker and feeds a gesture engine and a deterministic 120 Hz vehicle simulation, with AI opponents. 80+ tests, desktop build. | TypeScript · Three.js · MediaPipe · Electron |
 | 📚 **[RAG Doc Assistant](https://github.com/Krishna-44/rag-doc-assistant)** | Question answering over your documents. Hybrid BM25 + dense retrieval, Claude answers with native citations, abstains on out-of-scope questions, and a retrieval benchmark runs in CI. | Python · FastAPI · scikit-learn · Claude API |
 | 🤖 **[LLM Tool Agent](https://github.com/Krishna-44/llm-tool-agent)** | A transparent tool-using agent: typed Python functions become tool schemas; parallel tool calls, sandboxed file access, human approval for side effects, tracing and an end-to-end eval suite. | Python · Claude API |
